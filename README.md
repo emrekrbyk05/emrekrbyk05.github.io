@@ -4,6 +4,8 @@
 [Sitemin linki](https://emrekrbyk05.github.io/)
 
 ## Kullanılan Teknolojiler:
-- VsCode
+- VS Code
 - Git
 - GitHub
+- HTML
+- GitHub Pages
