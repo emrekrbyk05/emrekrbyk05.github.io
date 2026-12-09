@@ -5,8 +5,16 @@
 */
 
 :root {
-    --vurgu-rengi: #2a9d8f      ;  /* kırmızı: başlık şeridi ve linklerde kullanılır */
-    --ana-renk: #1d3557;    /* koyu lacivert: başlıklarda kullanılır */
+    --vurgu-rengi: #2a9d8f;
+    /* turkuaz: başlık şeridi ve linklerde kullanılır */
+    --ana-renk: #1d3557;
+    /* koyu lacivert: başlıklarda kullanılır */
+    --arka-plan: #f4f6fb;
+    /* çok açık gri-mavi: sayfanın arka planı */
+    --yazi-rengi: #2d3142;
+    /* koyu lacivert-gri: sayfanın yazıları */
+    --soluk-renk: #6c757d;
+    /* gri: alt başlıkların yazıları */
 }
 
 /* ===== 1. SAYFANIN GENELİ ===== */
@@ -14,51 +22,77 @@ body {
     /* Yazı tipi: önce Segoe UI'ı dener, yoksa sıradakini, en son herhangi bir sans-serif */
     font-family: "Segoe UI", Arial, sans-serif;
 
-    background-color: #f4f6fb;   /* çok açık gri-mavi arka plan */
-    color: #2d3142;              /* yazı rengi: tam siyah değil, koyu lacivert-gri (göze daha yumuşak) */
+    background-color: var(--arka-plan);
+    /* çok açık gri-mavi arka plan */
+    color: var(--yazi-rengi);
+    /* yazı rengi: tam siyah değil, koyu lacivert-gri (göze daha yumuşak) */
 
-    max-width: 700px;            /* içerik en fazla 700 piksel genişlikte olsun */
-    margin: 0 auto;              /* üst-alt 0, sağ-sol "auto" → içerik ekranın ORTASINA gelir */
-    padding: 40px 20px;          /* iç boşluk: üst-alt 40px, sağ-sol 20px (telefonda kenara yapışmasın) */
+    max-width: 700px;
+    /* içerik en fazla 700 piksel genişlikte olsun */
+    margin: 0 auto;
+    /* üst-alt 0, sağ-sol "auto" → içerik ekranın ORTASINA gelir */
+    padding: 40px 20px;
+    /* iç boşluk: üst-alt 40px, sağ-sol 20px (telefonda kenara yapışmasın) */
 
-    line-height: 1.6;            /* satır arası: yazı boyunun 1.6 katı → okunaklı paragraflar */
+    line-height: 1.6;
+    /* satır arası: yazı boyunun 1.6 katı → okunaklı paragraflar */
 }
 
 /* ===== 2. BAŞLIKLAR ===== */
 h1 {
-    font-size: 2.5em;            /* normal yazının 2.5 katı büyüklük */
-    color: var(--ana-renk);              /* koyu lacivert */
-    margin-bottom: 0;            /* altındaki tanıtım cümlesine yakın dursun */
+    font-size: 2.5em;
+    /* normal yazının 2.5 katı büyüklük */
+    color: var(--ana-renk);
+    /* koyu lacivert */
+    margin-bottom: 0;
+    /* altındaki tanıtım cümlesine yakın dursun */
 }
 
 /* "h1 + p" = h1'den HEMEN SONRA gelen p. Yani sadece adının altındaki tanıtım cümlesi */
-h1 + p {
-    color: #6c757d;              /* gri: ikinci planda olduğu belli olsun */
+h1+p {
+    color: var(--soluk-renk);
+    /* gri: ikinci planda olduğu belli olsun */
     margin-top: 5px;
     font-size: 1.1em;
 }
 
 h2 {
-    color: var(--ana-renk);              /* koyu lacivert */
-    margin-top: 40px;            /* her bölümün önünde boşluk → bölümler birbirinden ayrılır */
+    color: var(--ana-renk);
+    /* koyu lacivert */
+    margin-top: 40px;
+    /* her bölümün önünde boşluk → bölümler birbirinden ayrılır */
 
-    border-left: 5px solid var(--vurgu-rengi);  /* solda 5px kalınlığında kırmızı bir şerit */
-    padding-left: 12px;              /* şerit ile yazı arasında boşluk */
+    border-left: 5px solid var(--vurgu-rengi);
+    /* solda 5px kalınlığında turkuaz bir şerit */
+    padding-left: 12px;
+    /* şerit ile yazı arasında boşluk */
 }
 
 /* ===== 3. LİSTE ===== */
 li {
-    margin-bottom: 8px;          /* maddeler arasında biraz boşluk */
+    margin-bottom: 8px;
+    /* maddeler arasında biraz boşluk */
 }
 
 /* ===== 4. LİNKLER ===== */
 a {
-    color: var(--vurgu-rengi);              /* başlık şeridiyle aynı kırmızı → sitede tek bir "vurgu rengi" */
-    text-decoration: none;       /* linklerin altındaki varsayılan çizgiyi kaldır */
+    color: var(--vurgu-rengi);
+    /* başlık şeridiyle aynı turkuaz → sitede tek bir "vurgu rengi" */
+    text-decoration: none;
+    /* linklerin altındaki varsayılan çizgiyi kaldır */
     font-weight: bold;
 }
 
 /* ":hover" = fare ÜSTÜNE GELDİĞİNDE. Sadece o an uygulanır */
 a:hover {
-    text-decoration: underline;  /* fare gelince altı çizilsin → "buna tıklanır" hissi */
+    text-decoration: underline;
+    /* fare gelince altı çizilsin → "buna tıklanır" hissi */
+}
+
+/* ===== 5. KARANLIK MOD ===== */
+.karanlik {
+    --arka-plan: #1e1e2e;
+    --yazi-rengi: #e0e0e0;
+    --ana-renk: #a8c5ff;
+    --soluk-renk: #9a9aa8;
 }
