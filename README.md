@@ -9,3 +9,9 @@
 - GitHub
 - HTML
 - GitHub Pages
+- CSS
+- JavaScript
+
+## Özellikler
+- Karanlık/Aydınlık mod 
+- Telefon uyumluluğu
