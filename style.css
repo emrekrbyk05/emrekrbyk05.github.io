@@ -5,7 +5,7 @@
 */
 
 :root {
-    --vurgu-rengi: #e63946;  /* kırmızı: başlık şeridi ve linklerde kullanılır */
+    --vurgu-rengi: #2a9d8f      ;  /* kırmızı: başlık şeridi ve linklerde kullanılır */
     --ana-renk: #1d3557;    /* koyu lacivert: başlıklarda kullanılır */
 }
 
@@ -42,7 +42,7 @@ h2 {
     color: var(--ana-renk);              /* koyu lacivert */
     margin-top: 40px;            /* her bölümün önünde boşluk → bölümler birbirinden ayrılır */
 
-    border-left: 5px solid #e63946;  /* solda 5px kalınlığında kırmızı bir şerit */
+    border-left: 5px solid var(--vurgu-rengi);  /* solda 5px kalınlığında kırmızı bir şerit */
     padding-left: 12px;              /* şerit ile yazı arasında boşluk */
 }
 
