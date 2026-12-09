@@ -96,3 +96,17 @@ a:hover {
     --ana-renk: #a8c5ff;
     --soluk-renk: #9a9aa8;
 }
+
+#tema-butonu {
+    background-color: var(--vurgu-rengi);
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+#tema-butonu:hover {
+    opacity: 0.8;
+}
