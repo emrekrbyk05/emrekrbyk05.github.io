@@ -4,6 +4,11 @@
    yazılar YORUMDUR: tarayıcı onları okumaz, sadece insanlar için not.
 */
 
+:root {
+    --vurgu-rengi: #e63946;  /* kırmızı: başlık şeridi ve linklerde kullanılır */
+    --ana-renk: #1d3557;    /* koyu lacivert: başlıklarda kullanılır */
+}
+
 /* ===== 1. SAYFANIN GENELİ ===== */
 body {
     /* Yazı tipi: önce Segoe UI'ı dener, yoksa sıradakini, en son herhangi bir sans-serif */
@@ -22,7 +27,7 @@ body {
 /* ===== 2. BAŞLIKLAR ===== */
 h1 {
     font-size: 2.5em;            /* normal yazının 2.5 katı büyüklük */
-    color: #1d3557;              /* koyu lacivert */
+    color: var(--ana-renk);              /* koyu lacivert */
     margin-bottom: 0;            /* altındaki tanıtım cümlesine yakın dursun */
 }
 
@@ -34,7 +39,7 @@ h1 + p {
 }
 
 h2 {
-    color: #1d3557;
+    color: var(--ana-renk);              /* koyu lacivert */
     margin-top: 40px;            /* her bölümün önünde boşluk → bölümler birbirinden ayrılır */
 
     border-left: 5px solid #e63946;  /* solda 5px kalınlığında kırmızı bir şerit */
@@ -48,7 +53,7 @@ li {
 
 /* ===== 4. LİNKLER ===== */
 a {
-    color: #e63946;              /* başlık şeridiyle aynı kırmızı → sitede tek bir "vurgu rengi" */
+    color: var(--vurgu-rengi);              /* başlık şeridiyle aynı kırmızı → sitede tek bir "vurgu rengi" */
     text-decoration: none;       /* linklerin altındaki varsayılan çizgiyi kaldır */
     font-weight: bold;
 }
